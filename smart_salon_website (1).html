@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090909">
+<title>SMART SALON | Men's Grooming</title>
+<style>
+:root{--gold:#d6ad55;--bg:#090909;--panel:#141414;--muted:#b9b4a9}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:#fff;font-family:Arial,Helvetica,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;background:#090909ee;backdrop-filter:blur(12px);z-index:5;border-bottom:1px solid #292319}
+nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{font-weight:900;letter-spacing:3px;font-size:23px}.brand span{color:var(--gold)}
+.links{display:flex;gap:24px;color:#ddd;font-size:14px}.links a:hover{color:var(--gold)}
+.btn{display:inline-block;background:var(--gold);color:#111;padding:13px 21px;border-radius:3px;font-weight:800;letter-spacing:.5px}
+.hero{min-height:590px;display:grid;align-items:center;background:linear-gradient(90deg,#080808 4%,#080808e8 45%,#08080845),url('https://images.unsplash.com/photo-1504232961-1c2f3c6a7b5b?auto=format&fit=crop&w=1800&q=85');background-color:#17130c;background-size:cover;background-position:center}
+.hero-inner{padding:95px 0;max-width:650px}.eyebrow{color:var(--gold);letter-spacing:4px;text-transform:uppercase;font-size:12px;font-weight:bold}
+h1{font-size:clamp(45px,8vw,82px);line-height:.98;margin:18px 0;letter-spacing:-2px}h1 span{color:var(--gold)}
+.hero p{font-size:18px;color:#d0ccc3;max-width:510px;margin:24px 0 30px}
+section{padding:78px 0}.section-title{text-align:center;margin-bottom:38px}.section-title h2{font-size:34px;margin:6px 0}.section-title p{color:var(--muted);margin:0}
+.gold{color:var(--gold)}.services{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.service{background:var(--panel);border:1px solid #30291c;padding:25px;min-height:145px}.service .num{color:var(--gold);font-size:12px;letter-spacing:2px}.service h3{margin:12px 0 4px;font-size:19px}.service p{color:var(--muted);font-size:14px;margin:0}
+.about{background:#111}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}.about-art{min-height:330px;background:linear-gradient(145deg,#292116,#080808);border:1px solid #514124;display:grid;place-items:center;text-align:center;padding:30px}.about-art strong{font-size:42px;letter-spacing:5px;color:var(--gold)}.about-copy h2{font-size:35px;line-height:1.1}.about-copy p{color:var(--muted)}
+.booking{text-align:center;background:linear-gradient(135deg,#1d180e,#090909);border-top:1px solid #40331c;border-bottom:1px solid #40331c}.booking h2{font-size:36px;margin:8px 0}.booking p{color:var(--muted);margin:0 0 25px}
+footer{padding:30px 0;color:var(--muted);font-size:13px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:700px){.links{display:none}.hero{min-height:530px}.services{grid-template-columns:1fr 1fr}.about-grid{grid-template-columns:1fr}.about-art{min-height:220px}section{padding:58px 0}}
+@media(max-width:420px){.services{grid-template-columns:1fr}.brand{font-size:20px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="brand" href="#">SMART <span>SALON</span></a>
+<div class="links"><a href="#home">Home</a><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a></div>
+<a class="btn" href="https://wa.me/94715766503?text=Hello%20SMART%20SALON%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener">BOOK NOW</a>
+</nav></div></header>
+<main>
+<section class="hero" id="home"><div class="wrap"><div class="hero-inner">
+<div class="eyebrow">Men's Grooming • Style • Confidence</div>
+<h1>LOOK SHARP.<br><span>FEEL SMART.</span></h1>
+<p>Step in for a fresh cut, a clean beard and a style that feels like you. Welcome to SMART SALON.</p>
+<a class="btn" href="https://wa.me/94715766503?text=Hello%20SMART%20SALON%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener">BOOK YOUR APPOINTMENT ↗</a>
+</div></div></section>
+<section id="services"><div class="wrap"><div class="section-title"><div class="eyebrow">What we offer</div><h2>OUR <span class="gold">SERVICES</span></h2><p>Professional grooming for every style.</p></div>
+<div class="services">
+<div class="service"><div class="num">01 / CUT</div><h3>Hair Cut</h3><p>Fresh, clean cuts tailored to your look.</p></div>
+<div class="service"><div class="num">02 / BEARD</div><h3>Beard Styling</h3><p>Sharp shaping and neat beard styling.</p></div>
+<div class="service"><div class="num">03 / STYLE</div><h3>Hair Styling</h3><p>Get ready with a style made for you.</p></div>
+<div class="service"><div class="num">04 / CARE</div><h3>Hair Treatment</h3><p>Care and treatment for healthier-looking hair.</p></div>
+<div class="service"><div class="num">05 / COLOUR</div><h3>Hair Coloring</h3><p>Refresh your look with a new colour.</p></div>
+<div class="service"><div class="num">06 / SKIN</div><h3>Facial</h3><p>A fresh, clean facial grooming experience.</p></div>
+<div class="service"><div class="num">07 / KIDS</div><h3>Kids Hair Cut</h3><p>Neat haircuts for the young gentlemen.</p></div>
+</div></div></section>
+<section class="about" id="about"><div class="wrap about-grid">
+<div class="about-art"><div><div class="eyebrow">YOUR STYLE. OUR CRAFT.</div><strong>SMART<br>SALON</strong></div></div>
+<div class="about-copy"><div class="eyebrow">Welcome to SMART SALON</div><h2>GOOD STYLE<br><span class="gold">STARTS HERE.</span></h2><p>From everyday haircuts to beard styling and grooming treatments, we're here to help you look and feel your best.</p><p><strong class="gold">Location:</strong> Location details will be added soon.</p></div>
+</div></section>
+<section class="booking" id="contact"><div class="wrap"><div class="eyebrow">Let's get you looking sharp</div><h2>READY FOR A <span class="gold">FRESH LOOK?</span></h2><p>Message us on WhatsApp to arrange your appointment.</p><a class="btn" href="https://wa.me/94715766503?text=Hello%20SMART%20SALON%2C%20I%20would%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener">WHATSAPP: 071 576 6503</a></div></section>
+</main>
+<footer><div class="wrap foot"><div>© <span id="year"></span> SMART SALON. All rights reserved.</div><div>Men's Grooming • Black & Gold Edition</div></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
